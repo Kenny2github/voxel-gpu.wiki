@@ -1,0 +1,11 @@
+{|
+! Address
+! R/W
+! Register name
+! Description
+|-
+| 0xDEADBEEF
+| RO
+| dead_beef
+| Haha funny
+|}
