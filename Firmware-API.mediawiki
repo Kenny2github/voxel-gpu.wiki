@@ -1,0 +1,13 @@
+{|
+! Prototype
+! Parameter descriptions
+! Return description
+! Functional description
+|-
+| int deadbeef(void *base, bool real);
+|
+* base: Base address for hardware accesses
+* real: If false, don't really read the register.
+| Value of dead_beef register
+| Reads the Dead Beef register
+|}
